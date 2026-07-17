@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: sompo-tracker-api
+    runtime: node
+    buildCommand: npm install && npm run seed
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGIN
+        sync: false
+      - key: DATABASE_PATH
+        value: /opt/render/project/src/data/sompo.db

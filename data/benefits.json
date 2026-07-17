@@ -1,0 +1,156 @@
+{
+  "company": "PT INNOCEAN WORLDWIDE INDONESIA",
+  "insurer": "Sompo Insurance Indonesia",
+  "period": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "plans": {
+    "ip": { "basic": "IP-750", "premium": "IP-1000" },
+    "op": { "basic": "OP-250", "premium": "OP-300" },
+    "dental": { "basic": "DT-4000", "premium": "DT-5000" },
+    "glasses": { "basic": "GL-2000", "premium": "GL-2500" },
+    "maternity": { "basic": "MA-4000", "premium": "MA-4000" }
+  },
+  "roomClass": {
+    "basic": 600000,
+    "tolerance": 100000,
+    "description": "Kelas 3 - Rp 600.000/hari"
+  },
+  "generalTerms": [
+    { "title": "Usia Maksimal", "value": "65 tahun untuk peserta dewasa" },
+    { "title": "Tanggungan Keluarga", "value": "1 pasangan + maks 3 anak (0 hari - 25 tahun, pelajar, belum menikah & belum bekerja)" },
+    { "title": "Proses Reimbursement", "value": "10 hari kerja setelah dokumen lengkap" },
+    { "title": "Kadaluarsa Klaim", "value": "60 hari kalender dari tanggal pelayanan" },
+    { "title": "Kadaluarsa Re-Claim", "value": "30 hari kalender sejak surat pending" },
+    { "title": "Reprint Kartu", "value": "Rp 15.000 / kartu" },
+    { "title": "Pre-existing Condition", "value": "Dihapuskan (tidak ada masa tunggu)" },
+    { "title": "Resep Obat Non Kronis", "value": "Maks 7 hari" },
+    { "title": "Resep Obat Kronis", "value": "Maks 30 hari" }
+  ],
+  "categories": [
+    {
+      "id": "inpatient",
+      "name": "Rawat Inap",
+      "icon": "BedDouble",
+      "color": "#00D4FF",
+      "annualLimit": { "IP-750": null, "IP-1000": null },
+      "annualLimitLabel": "Tidak Terbatas",
+      "benefits": [
+        { "no": 1, "name": "Biaya Kamar dan Menginap / Hari", "unit": "per hari", "maxDays": 365, "limits": { "IP-750": 750000, "IP-1000": 1000000 } },
+        { "no": 2, "name": "Biaya Rumah Sakit Lainnya", "unit": "per ketidakmampuan", "limits": { "IP-750": 20000000, "IP-1000": 22500000 }, "description": "Obat, Test Diagnostik, Oksigen, Transfusi Darah, Alat sewa Medis" },
+        { "no": 3, "name": "Biaya Perawatan ICU / Hari", "unit": "per hari", "maxDays": 30, "limits": { "IP-750": 1500000, "IP-1000": 2000000 } },
+        { "no": 4, "name": "Biaya Dokter / Hari", "unit": "per hari", "maxDays": 365, "limits": { "IP-750": 550000, "IP-1000": 600000 } },
+        { "no": 5, "name": "Biaya Dokter Spesialis / Hari", "unit": "per hari", "maxDays": 365, "limits": { "IP-750": 550000, "IP-1000": 750000 } },
+        { "no": 6, "name": "Biaya Dokter Bedah, Bius & Kamar Operasi", "unit": "per ketidakmampuan", "limits": { "IP-750": 40000000, "IP-1000": 60000000 } },
+        { "no": 7, "name": "Biaya Perawat Pribadi / Hari", "unit": "per hari", "maxDays": 365, "limits": { "IP-750": 500000, "IP-1000": 600000 } },
+        { "no": 8, "name": "Ambulans", "unit": "per ketidakmampuan", "limits": { "IP-750": 500000, "IP-1000": 600000 } },
+        { "no": 9, "name": "Rawat Jalan Darurat (kecelakaan)", "unit": "per ketidakmampuan", "limits": { "IP-750": 3750000, "IP-1000": 4000000 } },
+        { "no": 10, "name": "Rawat Darurat Gigi (kecelakaan)", "unit": "per ketidakmampuan", "limits": { "IP-750": 3750000, "IP-1000": 4000000 } },
+        { "no": 11, "name": "Perawatan Sebelum (30 hari) & Sesudah (90 hari) Rawat Inap", "unit": "per ketidakmampuan", "limits": { "IP-750": 2500000, "IP-1000": 3400000 } },
+        { "no": 12, "name": "Santunan Pemakaman/Kremasi", "unit": "per ketidakmampuan", "limits": { "IP-750": 15000000, "IP-1000": 20000000 }, "condition": "Usia 1-55 tahun" },
+        { "no": 13, "name": "Biaya Kematian & Cacat Tetap Total (kecelakaan)", "unit": "per ketidakmampuan", "limits": { "IP-750": 15000000, "IP-1000": 20000000 } },
+        { "no": 14, "name": "Santunan Harian Rawat Inap (BPJS/Asuransi Lain)", "unit": "per hari", "limits": { "IP-750": 750000, "IP-1000": 1000000 } },
+        { "no": 15, "name": "Santunan Harian Rawat Inap Covid-19", "unit": "per hari", "maxDays": 14, "limits": { "IP-750": 750000, "IP-1000": 1000000 } }
+      ],
+      "notes": [
+        "Masa pemulihan benefit: 10 hari kalender (diagnosa sama), 0 hari (diagnosa berbeda)",
+        "Toleransi kamar: 1 tingkat lebih tinggi maks 3x24 jam jika kamar penuh",
+        "Hospital Cash Plan (HCP): Limit Kamar x 2 x Lama hari perawatan"
+      ]
+    },
+    {
+      "id": "outpatient",
+      "name": "Rawat Jalan",
+      "icon": "Stethoscope",
+      "color": "#7C3AED",
+      "annualLimit": { "OP-250": 10000000, "OP-300": 12500000 },
+      "benefits": [
+        { "no": 1, "name": "Biaya Konsultasi", "unit": "per kunjungan", "limits": { "OP-250": 250000, "OP-300": 300000 } },
+        { "no": 2, "name": "Biaya Dokter Spesialis (Tanpa Rujukan)", "unit": "per kunjungan", "limits": { "OP-250": 500000, "OP-300": 600000 } },
+        { "no": 3, "name": "Biaya Obat-obatan", "unit": "per tahun", "limits": { "OP-250": null, "OP-300": null }, "limitLabel": "Sesuai Tagihan" },
+        { "no": 4, "name": "Biaya Rontgen, Diagnostik & Laboratorium", "unit": "per tahun", "limits": { "OP-250": null, "OP-300": null }, "limitLabel": "Sesuai Tagihan" },
+        { "no": 5, "name": "Biaya Fisioterapi", "unit": "per kunjungan", "limits": { "OP-250": 350000, "OP-300": 400000 } },
+        { "no": 6, "name": "Paket Imunisasi / Vaksinasi", "unit": "per tahun", "limits": { "OP-250": 1500000, "OP-300": 2000000 } },
+        { "no": 7, "name": "Paket Keluarga Berencana", "unit": "per tahun", "limits": { "OP-250": 800000, "OP-300": 900000 } },
+        { "no": 8, "name": "Biaya Pemeriksaan Refraksi Mata", "unit": "1 kunjungan/tahun", "limits": { "OP-250": 300000, "OP-300": 300000 } },
+        { "no": 9, "name": "Biaya Administrasi", "unit": "per kunjungan", "limits": { "OP-250": 100000, "OP-300": 100000 } }
+      ],
+      "notes": [
+        "Good Doctor Telemedicine: Dokter Umum Rp 25.000, Sp. Anak & Sp. Penyakit Dalam Rp 100.000",
+        "Resep Iter maks 3x, jeda 30 hari antar penebusan",
+        "Imunisasi dasar anak maks 5 tahun: BCG, DPT, Polio, Campak, Hepatitis B, HIB"
+      ]
+    },
+    {
+      "id": "dental",
+      "name": "Rawat Gigi",
+      "icon": "Smile",
+      "color": "#F59E0B",
+      "annualLimit": { "DT-4000": 4000000, "DT-5000": 5000000 },
+      "benefits": [
+        { "no": 1, "name": "Perawatan Gigi (Umum, Khusus, Pencegahan & Gigi Palsu)", "unit": "per tahun", "limits": { "DT-4000": null, "DT-5000": null }, "limitLabel": "Sesuai Tagihan" }
+      ],
+      "subcategories": [
+        "Perawatan Umum: penambalan, pencabutan, rontgen, abses, perawatan akar",
+        "Perawatan Khusus: pembedahan periodontal, gold inlay, jaket gigi, jembatan, apicoectomy",
+        "Perawatan Pencegahan: pembersihan karang gigi, pemolesan",
+        "Gigi Palsu: akibat hilangnya gigi karena sakit/kecelakaan"
+      ]
+    },
+    {
+      "id": "glasses",
+      "name": "Kacamata",
+      "icon": "Glasses",
+      "color": "#10B981",
+      "annualLimit": { "GL-2000": 2000000, "GL-2500": 2500000 },
+      "frequency": "1 tahun sekali",
+      "benefits": [
+        { "no": 1, "name": "Lensa & Bingkai Kacamata", "unit": "per tahun", "limits": { "GL-2000": 2000000, "GL-2500": 2500000 } }
+      ],
+      "notes": [
+        "Berlaku Reimbursement",
+        "Minimum lensa minus 3/4 dioptri atau silindris 1/2 dioptri",
+        "Minimum perubahan 1/2 dioptri",
+        "Wajib resep Dokter Spesialis Mata"
+      ]
+    },
+    {
+      "id": "maternity",
+      "name": "Rawat Bersalin",
+      "icon": "Baby",
+      "color": "#EC4899",
+      "annualLimit": { "MA-4000": null },
+      "annualLimitLabel": "Tidak Terbatas",
+      "benefits": [
+        { "no": 1, "name": "Melahirkan Normal", "unit": "per tahun", "limits": { "MA-4000": 4000000 } },
+        { "no": 2, "name": "Melahirkan dengan Operasi / Caesar", "unit": "per tahun", "limits": { "MA-4000": 8000000 } },
+        { "no": 3, "name": "Keguguran", "unit": "per tahun", "limits": { "MA-4000": 2250000 } },
+        { "no": 4, "name": "Paket Perawatan Sebelum & Sesudah Persalinan", "unit": "per tahun", "limits": { "MA-4000": 1750000 } },
+        { "no": 5, "name": "Komplikasi Kehamilan", "unit": "per tahun", "limits": { "MA-4000": 2250000 } },
+        { "no": 6, "name": "Santunan Melahirkan (dengan BPJS)", "unit": "per tahun", "limits": { "MA-4000": 2000000 } }
+      ],
+      "notes": [
+        "Karyawati menikah & istri karyawan, usia maks 45 tahun, anak < 3",
+        "Tidak ada masa tunggu persalinan & keguguran",
+        "Perawatan sebelum & sesudah melahirkan: 40 hari"
+      ]
+    }
+  ],
+  "exclusions": [
+    "Kondisi Bawaan dan komplikasinya",
+    "Pembedahan/perawatan kosmetik (kecuali akibat kecelakaan)",
+    "Ketagihan obat terlarang, alkohol, melukai diri sendiri",
+    "Penyakit akibat peperangan, kerusuhan, kegiatan militer",
+    "Olahraga berbahaya (terjun payung, tinju, balap, dll)",
+    "Gangguan kejiwaan, mental dan sistem syaraf",
+    "Vitamin/food suplemen berdiri sendiri",
+    "Pemeriksaan kesehatan rutin",
+    "HIV/AIDS dan segala akibatnya",
+    "Penyakit kelamin",
+    "Pengobatan alternatif (sinshe, dukun, tabib)",
+    "Kista, Endometriosis, Myom terkait fertilitas/infertilitas",
+    "Biaya non-medis (telepon, ekstra bed, laundry, dll)",
+    "Screening Mandiri Covid-19 tanpa gejala"
+  ]
+}
