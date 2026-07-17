@@ -2,10 +2,14 @@
   "name": "sompo-tracker-api",
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
-    "seed": "node src/seed.js"
+    "seed": "node src/seed.js",
+    "build": "npm rebuild better-sqlite3"
   },
   "dependencies": {
     "better-sqlite3": "^11.8.1",

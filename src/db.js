@@ -4,10 +4,12 @@ import { dirname, join } from 'path';
 import { existsSync, mkdirSync } from 'fs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const dataDir = join(__dirname, '..', 'data');
-if (!existsSync(dataDir)) mkdirSync(dataDir, { recursive: true });
+const defaultDataDir = join(__dirname, '..', 'data');
+const dbPath = process.env.DATABASE_PATH || join(defaultDataDir, 'sompo.db');
+const dbDir = dirname(dbPath);
 
-const dbPath = process.env.DATABASE_PATH || join(dataDir, 'sompo.db');
+if (!existsSync(dbDir)) mkdirSync(dbDir, { recursive: true });
+
 const db = new Database(dbPath);
 
 db.pragma('journal_mode = WAL');
